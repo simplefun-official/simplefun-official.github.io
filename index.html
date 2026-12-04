@@ -1,30 +1,187 @@
 <!doctype html>
 <html lang="ko">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>심플펀게임즈</title>
-<style>
-  :root { --bg:#fbfaf7; --fg:#22201c; --muted:#6b665d; --line:#e4e0d8; --accent:#b4532a; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#1a1916; --fg:#ece8e0; --muted:#a39d92; --line:#3a3731; --accent:#e08a5e; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.75 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:64px 16px; }
-  h1 { font-size:2rem; margin:0; }
-  p { color:var(--muted); }
-  ul { list-style:none; padding:0; margin:32px 0; }
-  li { border-top:1px solid var(--line); padding:14px 0; }
-  a { color:var(--accent); text-decoration:none; font-weight:600; }
-</style>
-</head>
-<body>
-<main>
-<h1>심플펀게임즈</h1>
-<p>SimpleFun Games · 작고 즐거운 게임을 만듭니다.</p>
-<ul>
-  <li><a href="privacy.html">개인정보처리방침 · Privacy Policy</a></li>
-  <li><a href="terms.html">서비스 이용약관 · Terms of Service</a></li>
-</ul>
-<p>문의 · Contact: <a href="mailto:simplefun.official@gmail.com">simplefun.official@gmail.com</a></p>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>심플펀게임즈 — 짧게 한 판, 가볍게 한 판</title>
+<meta name="description" content="규칙은 한 줄, 한 판은 몇 분. 토스 앱인토스에서 만나는 심플펀게임즈의 게임들.">
+<meta name="theme-color" content="#e5dfd0">
+<link rel="canonical" href="https://simplefun-official.github.io/">
+<link rel="alternate" hreflang="ko" href="https://simplefun-official.github.io/">
+<link rel="alternate" hreflang="en" href="https://simplefun-official.github.io/en/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="심플펀게임즈">
+<meta property="og:title" content="심플펀게임즈 — 짧게 한 판, 가볍게 한 판">
+<meta property="og:description" content="규칙은 한 줄, 한 판은 몇 분. 토스 앱인토스에서 만나는 심플펀게임즈의 게임들.">
+<meta property="og:url" content="https://simplefun-official.github.io/">
+<meta property="og:image" content="https://simplefun-official.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap">
+<link rel="stylesheet" href="retro.css">
+
+<header class="top g">
+  <a class="word" href="#top"><img class="mk" src="img/brand.png" alt="" width="30" height="30"><b>SIMPLEFUN</b></a>
+  <div class="score px" aria-hidden="true"><span>1UP <b id="sc">000000</b></span><span class="hs">HI-SCORE 010000</span><span class="lives"><i></i><i></i><i></i></span></div>
+  <nav class="px"><a href="#games">GAMES</a><a class="hide-m" href="#spec">SPEC</a><a class="hide-m" href="#maker">CONTACT</a><a href="en/index.html">EN</a></nav>
+</header>
+
+<main id="top">
+<section class="hero g" aria-label="첫 화면">
+  <div>
+    <div class="kick px"><span>SIMPLEFUN GAMES · SEOUL · 2026</span><span class="blink">▶ PRESS START</span></div>
+    <h1><span>짧게 한 판,</span><span class="b">가볍게 한 판.</span></h1>
+    <p class="lede">규칙은 한 줄, 한 판은 몇 분. 버스를 기다리는 3분, 엘리베이터 앞 30초를 가장 재밌게 채우는 게임을 만듭니다.</p>
+    <div class="btns"><a class="pxbtn step" href="#games">▶ 게임 고르기</a><a class="pxbtn ghost step" href="#maker">문의하기</a></div>
+    <div class="howto px"><span><kbd>◀</kbd><kbd>▶</kbd>게임 바꾸기</span><span><kbd>A</kbd>컬러 화면</span><span><kbd>B</kbd>흑백 화면</span></div>
+  </div>
+  <div class="console" id="console">
+    <div class="cartname" aria-live="polite">NOW PLAYING<b id="hn">돌개바람</b></div>
+    <div class="body">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="bezel">
+        <div class="tag"><span>SF-26 POCKET PLAYER</span><span>12 GAMES</span></div>
+        <div class="pwr"><i></i>PWR</div>
+        <div class="screen">
+          <div class="boot" aria-hidden="true"><div><b>SIMPLEFUN</b><small>짧게 한 판 · 가볍게 한 판</small></div></div>
+          <video id="hv" src="media/n-dolgae12.mp4" poster="media/n-dolgae12.jpg" muted loop playsinline autoplay aria-label="실제 게임 화면"></video>
+          <div class="osd" id="osd"><span>◀</span><span id="osdt">1/4 <b>돌개바람</b></span><span>▶</span></div>
+        </div>
+      </div>
+      <div class="brandline"><b>SIMPLEFUN</b><span class="px">POCKET · 12 GAMES</span></div>
+      <div class="ctrls">
+        <div class="dpad"><button class="u" type="button" data-k="prev" aria-label="이전 게임">▲</button><button class="l" type="button" data-k="prev" aria-label="이전 게임">◀</button><span class="mid"></span><button class="r" type="button" data-k="next" aria-label="다음 게임">▶</button><button class="d" type="button" data-k="next" aria-label="다음 게임">▼</button></div>
+        <div class="ab"><button type="button" data-k="b" aria-label="흑백 화면">B</button><button type="button" data-k="a" aria-label="컬러 화면">A</button></div>
+      </div>
+      <div class="ss"><button type="button" data-k="select"><i></i>SELECT</button><button type="button" data-k="start"><i></i>START</button></div>
+      <div class="speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="blocks" aria-hidden="true"><div class="track" id="blocks"></div></div>
+
+<section class="g" id="games">
+  <div class="sh"><div><span class="stage">STAGE 1 <em>GAMES</em></span><h2>지금 토스에서 할 수 있는 게임</h2></div><p>카트리지를 누르면 위 게임기에 꽂혀서 실제 게임 화면이 나와요. 모두 토스 앱인토스에서 설치 없이 열려요.</p></div>
+  <div class="carts" id="carts"></div>
+</section>
+
+<section class="g" id="spec">
+  <div class="sh"><div><span class="stage">STAGE 2 <em>SPEC</em></span><h2>심플펀 설계도</h2></div><p>로고의 조각 하나하나가 우리가 지키는 약속이에요. 게임마다 네 조각을 빠짐없이 끼워요.</p></div>
+  <div class="spec">
+    <div class="col">
+      <div class="part"><div class="k"><i style="background:var(--red)"></i>BLOCK 01 · ROUND</div><h3>한 판은 짧게</h3><p>규칙은 한 줄, 한 판은 몇 분. 언제 멈춰도 아깝지 않게.</p></div>
+      <div class="part"><div class="k"><i style="background:var(--yel)"></i>BLOCK 02 · FUN</div><h3>재미가 먼저</h3><p>처음 하는 사람의 눈으로 재미를 따로 채점하고, 못 넘으면 내지 않아요.</p></div>
+    </div>
+    <canvas id="logo" width="840" height="840" aria-label="심플펀게임즈 로고(흑백 망점)"></canvas>
+    <div class="col">
+      <div class="part"><div class="k"><i style="background:var(--grn)"></i>BLOCK 03 · HOME</div><h3>우리 풍경</h3><p>먹빛 돌개바람, 한지 판화, 칠석 까치다리, 출근길 지하철.</p></div>
+      <div class="part"><div class="k"><i style="background:var(--pur)"></i>BLOCK 04 · SAFE</div><h3>누구나 안심</h3><p>모든 게임 전체이용가. 운에 돈을 거는 요소 없이 실력과 생각으로.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="g" id="maker">
+  <div class="sh"><div><span class="stage">STAGE 3 <em>MAKER</em></span><h2>만든 곳</h2></div><p>서울, 2026년 창립</p></div>
+  <div class="maker">
+    <div class="big" aria-label="Simplefun Games"><span>SIMPLE</span><span>FUN</span><span>GAMES</span></div>
+    <div class="txt">
+      <p>버스를 기다리는 3분, 엘리베이터 안의 30초. 심플펀게임즈는 그 짧은 틈을 즐거운 한 판으로 바꾸는 작은 게임 스튜디오예요.</p>
+      <p>제휴, 입점, 게임 문의는 모두 메일로 받아요.</p>
+      <div class="mail"><span>simplefun.official@gmail.com</span><button type="button" id="cp" class="pxbtn step">복사</button></div>
+    </div>
+  </div>
+</section>
+<div class="continue g"><b>CONTINUE?</b><a class="pxbtn step" href="#top">▲ 처음으로</a></div>
 </main>
-</body>
-</html>
+
+<footer class="g">
+  <div>상호 심플펀게임즈 · 대표 박지연 · 사업자등록번호 517-45-01342 · 통신판매업신고 제2026-서울강남-06954호<br>서울특별시 강남구 테헤란로70길 12, 4층 402-81b호 · simplefun.official@gmail.com · © 2026 SIMPLEFUN GAMES</div>
+  <nav><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="en/index.html">English</a></nav>
+</footer>
+
+<script>
+(() => {
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const G = [
+  { v:'n-dolgae12', n:'심플펀게임즈', sub:'돌개바람', code:'SF-01', tag:'9 IN 1', logo:'bundle', c:'#9cc3ff', d:'돌개바람·별빛 금고·색실 잇기까지 아홉 게임 모음', gen:'퍼즐 · 아케이드' },
+  { v:'b-3dae', n:'뇌 3대', code:'SF-02', tag:'BRAIN', logo:'brain3', c:'#c7b4ff', d:'오늘 머리로 몇 kg 들 수 있나요? 문해·기억·추리', gen:'두뇌 · 퍼즐' },
+  { v:'s-laser', n:'레이저 타이쿤', code:'SF-03', tag:'TYCOON', logo:'laser', c:'#ffb3cf', d:'셔터를 올리면 내 샵이 시작되는 경영 타이쿤', gen:'경영 · 시뮬레이션' },
+  { v:'s-metro3', n:'천국철', code:'SF-04', tag:'ROUTE', logo:'metro', c:'#ffc7a8', d:'노선 한 줄에 출근길이 풀리는 노선 퍼즐', gen:'노선 퍼즐 · 전략' },
+];
+// 카트리지
+document.getElementById('carts').innerHTML = G.map((g, i) => `
+  <div class="cart" data-i="${i}" style="--c:${g.c}"><span class="ridge"><i></i><i></i><i></i><i></i><i></i></span><span class="lab"><span class="art"><video src="media/${g.v}.mp4" poster="media/${g.v}.jpg" muted loop playsinline preload="none"></video></span>
+    <span class="txt" style="display:block"><span class="row"><span>${g.code}</span><span>${g.tag}</span></span><h3><img src="img/${g.logo}-logo-s.jpg" alt="">${g.n}</h3><p>${g.d}</p><span class="row"><span>${g.gen}</span><span>전체</span></span></span>
+    <span class="acts"><button class="ins" type="button">▲ 게임기에 꽂기</button><a href="games/${g.logo}.html">자세히 ▶</a></span></span><span class="pins"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>`).join('');
+// 테트로미노 띠
+const SH = { I:[[0,0],[1,0],[2,0],[3,0]], O:[[0,0],[1,0],[0,1],[1,1]], T:[[0,0],[1,0],[2,0],[1,1]], L:[[0,0],[0,1],[1,1],[2,1]], J:[[2,0],[0,1],[1,1],[2,1]], S:[[1,0],[2,0],[0,1],[1,1]], Z:[[0,0],[1,0],[1,1],[2,1]] };
+const COL = ['#e5402b','#f07c1a','#f3c21b','#2fb34d','#1fb8cf','#8b3fc4','#2457d6'], keys = Object.keys(SH); let bh = '';
+for (let r = 0; r < 2; r++) keys.concat(keys).forEach((k, i) => {
+  const cells = SH[k], w = Math.max(...cells.map(c => c[0])) + 1, h = Math.max(...cells.map(c => c[1])) + 1, u = 22;
+  bh += `<svg viewBox="0 0 ${w*u} ${2*u}">${cells.map(([x, y]) => `<rect x="${x*u+1}" y="${(y+2-h)*u+1}" width="${u-2}" height="${u-2}" fill="${COL[(i*3)%7]}" stroke="#1b1a17" stroke-width="2"/><rect x="${x*u+4}" y="${(y+2-h)*u+4}" width="6" height="3" fill="rgba(255,255,255,.55)"/>`).join('')}</svg>`;
+});
+document.getElementById('blocks').innerHTML = bh;
+
+// 게임기: 켜기(부팅) → 십자키·A/B·카트리지로 조작
+const con = document.getElementById('console'), hv = document.getElementById('hv'), hn = document.getElementById('hn'), osd = document.getElementById('osd'), osdt = document.getElementById('osdt');
+let gi = 0, auto, osdT;
+function show(i, why){
+  gi = (i + G.length) % G.length; const g = G[gi];
+  hv.src = `media/${g.v}.mp4`; hv.poster = `media/${g.v}.jpg`; hv.play().catch(() => {});
+  hn.textContent = g.sub || g.n;
+  osdt.innerHTML = `${gi+1}/${G.length} <b>${g.n}</b>`; osd.classList.add('show'); clearTimeout(osdT); osdT = setTimeout(() => osd.classList.remove('show'), 1600);
+  if (why === 'cart'){ con.classList.remove('bump'); void con.offsetWidth; con.classList.add('bump'); }
+}
+function restartAuto(){ clearInterval(auto); if (!reduce) auto = setInterval(() => show(gi + 1), 7000); }
+setTimeout(() => { con.classList.add('on'); restartAuto(); }, reduce ? 0 : 1900);
+con.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (!b) return; const k = b.dataset.k;
+  if (!con.classList.contains('on')) con.classList.add('on');
+  if (k === 'next' || k === 'start') show(gi + 1); else if (k === 'prev' || k === 'select') show(gi - 1);
+  else if (k === 'a') con.classList.add('color'); else if (k === 'b') con.classList.remove('color');
+  restartAuto(); });
+addEventListener('keydown', e => { if (e.target.closest('input,textarea')) return;
+  if (e.key === 'ArrowRight') { show(gi + 1); restartAuto(); } else if (e.key === 'ArrowLeft') { show(gi - 1); restartAuto(); }
+  else if (e.key.toLowerCase() === 'a') con.classList.add('color'); else if (e.key.toLowerCase() === 'b') con.classList.remove('color'); });
+document.querySelectorAll('.cart').forEach(c => { const v = c.querySelector('video');
+  c.addEventListener('pointerenter', () => v.play().catch(() => {})); c.addEventListener('pointerleave', () => v.pause());
+  c.querySelector('.ins').addEventListener('click', () => { c.classList.remove('in'); void c.offsetWidth; c.classList.add('in'); con.classList.add('on');
+    document.getElementById('top').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); setTimeout(() => show(+c.dataset.i, 'cart'), reduce ? 0 : 450); restartAuto(); }); });
+// 점수: 내려 읽을수록 오른다
+const sc = document.getElementById('sc');
+addEventListener('scroll', () => { const p = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight); sc.textContent = String(Math.round(p*10000/10)*10).padStart(6, '0'); }, { passive: true });
+
+// 로고: 원래 색을 그대로 둔 픽셀 그림
+const PAL = [[229,64,43],[240,124,26],[243,194,27],[47,179,77],[31,184,207],[139,63,196],[27,26,23],[200,198,190],[245,243,234]];
+function pixelLogo(img, n, cv){
+  const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, n, n);
+  const d = x.getImageData(0, 0, n, n).data, bg = [d[0], d[1], d[2]], o = cv.getContext('2d'), s = cv.width/n;
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++){
+    const k = (j*n + i)*4, p = [d[k], d[k+1], d[k+2]];
+    if (Math.hypot(p[0]-bg[0], p[1]-bg[1], p[2]-bg[2]) < 70) continue;
+    let best = PAL[0], bd = 1e9; for (const q of PAL){ const dd = (p[0]-q[0])**2 + (p[1]-q[1])**2 + (p[2]-q[2])**2; if (dd < bd){ bd = dd; best = q; } }
+    o.fillStyle = `rgb(${best})`; o.fillRect(Math.floor(i*s), Math.floor(j*s), Math.ceil(s), Math.ceil(s));
+  }
+}
+// 설계도 로고: 흑백 망점(베이어 디더) — 블록 조각마다 다른 회색 → 망점 밀도로 갈린다
+function ditherLogo(img, cv){
+  const n = 210, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, n, n);
+  const d = x.getImageData(0, 0, n, n).data, bg = [d[0], d[1], d[2]], B = [[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];
+  const o = cv.getContext('2d'), s = cv.width/n; o.fillStyle = '#1b1a17';
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++){
+    const k = (j*n + i)*4, r = d[k], g = d[k+1], b = d[k+2];
+    if (Math.hypot(r-bg[0], g-bg[1], b-bg[2]) < 70) continue;
+    const lum = (0.299*r + 0.587*g + 0.114*b)/255, mx = Math.max(r,g,b), mn = Math.min(r,g,b);
+    let dark;
+    if (lum < 0.25) dark = 1; else if (mx - mn < 40) dark = lum > 0.7 ? 0.25 : 0.5;
+    else { const cc = mx - mn; let h; if (mx === r) h = ((g-b)/cc + 6) % 6; else if (mx === g) h = (b-r)/cc + 2; else h = (r-g)/cc + 4; h *= 60;
+      dark = h < 18 || h >= 330 ? 0.82 : h < 40 ? 0.55 : h < 70 ? 0.2 : h < 160 ? 0.68 : h < 210 ? 0.36 : 0.92; }
+    if (dark*16 > B[j%4][i%4]) o.fillRect(i*s, j*s, s, s);
+  }
+}
+const img = new Image(); img.onload = () => { ditherLogo(img, document.getElementById('logo')); }; img.src = 'img/brand.png';
+document.getElementById('cp').addEventListener('click', e => { const b = e.currentTarget;
+  try { navigator.clipboard.writeText('simplefun.official@gmail.com').then(() => { b.textContent = '복사됨'; setTimeout(() => b.textContent = '복사', 1500); }, () => {}); } catch (_) {} });
+})();
+</script>

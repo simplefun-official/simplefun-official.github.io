@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SimpleFun Games — One quick round, one light round</title>
+<meta name="description" content="One-line rules, rounds that last minutes. Games by SimpleFun Games, playable on Toss.">
+<meta name="theme-color" content="#e5dfd0">
+<link rel="canonical" href="https://simplefun-official.github.io/en/">
+<link rel="alternate" hreflang="ko" href="https://simplefun-official.github.io/">
+<link rel="alternate" hreflang="en" href="https://simplefun-official.github.io/en/">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="SimpleFun Games">
+<meta property="og:title" content="SimpleFun Games — One quick round, one light round">
+<meta property="og:description" content="One-line rules, rounds that last minutes. Games by SimpleFun Games, playable on Toss.">
+<meta property="og:url" content="https://simplefun-official.github.io/en/">
+<meta property="og:image" content="https://simplefun-official.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap">
+<link rel="stylesheet" href="../retro.css">
+
+<header class="top g">
+  <a class="word" href="#top"><img class="mk" src="../img/brand.png" alt="" width="30" height="30"><b>SIMPLEFUN</b></a>
+  <div class="score px" aria-hidden="true"><span>1UP <b id="sc">000000</b></span><span class="hs">HI-SCORE 010000</span><span class="lives"><i></i><i></i><i></i></span></div>
+  <nav class="px"><a href="#games">GAMES</a><a class="hide-m" href="#spec">SPEC</a><a class="hide-m" href="#maker">CONTACT</a><a href="../index.html">KO</a></nav>
+</header>
+
+<main id="top">
+<section class="hero g" aria-label="Home">
+  <div>
+    <div class="kick px"><span>SIMPLEFUN GAMES · SEOUL · 2026</span><span class="blink">▶ PRESS START</span></div>
+    <h1><span>One quick round,</span><span class="b">one light round.</span></h1>
+    <p class="lede">One-line rules, rounds that last minutes. We make games that turn three minutes at a bus stop or thirty seconds by the elevator into the best part of your day.</p>
+    <div class="btns"><a class="pxbtn step" href="#games">▶ PICK A GAME</a><a class="pxbtn ghost step" href="#maker">CONTACT</a></div>
+    <div class="howto px"><span><kbd>◀</kbd><kbd>▶</kbd>Switch game</span><span><kbd>A</kbd>Color</span><span><kbd>B</kbd>Mono</span></div>
+  </div>
+  <div class="console" id="console">
+    <div class="cartname" aria-live="polite">NOW PLAYING<b id="hn">Whirlwind</b></div>
+    <div class="body">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="bezel">
+        <div class="tag"><span>SF-26 POCKET PLAYER</span><span>12 GAMES</span></div>
+        <div class="pwr"><i></i>PWR</div>
+        <div class="screen">
+          <div class="boot" aria-hidden="true"><div><b>SIMPLEFUN</b><small>ONE QUICK ROUND</small></div></div>
+          <video id="hv" src="../media/n-dolgae12.mp4" poster="../media/n-dolgae12.jpg" muted loop playsinline autoplay aria-label="Gameplay"></video>
+          <div class="osd" id="osd"><span>◀</span><span id="osdt">1/4 <b>SimpleFun Games</b></span><span>▶</span></div>
+        </div>
+      </div>
+      <div class="brandline"><b>SIMPLEFUN</b><span class="px">POCKET · 12 GAMES</span></div>
+      <div class="ctrls">
+        <div class="dpad"><button class="u" type="button" data-k="prev" aria-label="Previous game">▲</button><button class="l" type="button" data-k="prev" aria-label="Previous game">◀</button><span class="mid"></span><button class="r" type="button" data-k="next" aria-label="Next game">▶</button><button class="d" type="button" data-k="next" aria-label="Next game">▼</button></div>
+        <div class="ab"><button type="button" data-k="b" aria-label="Mono screen">B</button><button type="button" data-k="a" aria-label="Color screen">A</button></div>
+      </div>
+      <div class="ss"><button type="button" data-k="select"><i></i>SELECT</button><button type="button" data-k="start"><i></i>START</button></div>
+      <div class="speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="blocks" aria-hidden="true"><div class="track" id="blocks"></div></div>
+
+<section class="g" id="games">
+  <div class="sh"><div><span class="stage">STAGE 1 <em>GAMES</em></span><h2>Play them now on Toss</h2></div><p>Insert a cartridge to play real gameplay on the console above. Every game opens instantly inside the Toss app, nothing to install.</p></div>
+  <div class="carts" id="carts"></div>
+</section>
+
+<section class="g" id="spec">
+  <div class="sh"><div><span class="stage">STAGE 2 <em>SPEC</em></span><h2>The SimpleFun blueprint</h2></div><p>Every block in our logo is a promise. Each game we ship fits all four.</p></div>
+  <div class="spec">
+    <div class="col">
+      <div class="part"><div class="k"><i style="background:var(--red)"></i>BLOCK 01 · ROUND</div><h3>Short rounds</h3><p>One-line rules and rounds that last minutes, so stopping anytime never feels like a loss.</p></div>
+      <div class="part"><div class="k"><i style="background:var(--yel)"></i>BLOCK 02 · FUN</div><h3>Fun comes first</h3><p>We score fun through the eyes of a first-time player and do not ship games that miss the bar.</p></div>
+    </div>
+    <canvas id="logo" width="840" height="840" aria-label="SimpleFun Games logo (halftone)"></canvas>
+    <div class="col">
+      <div class="part"><div class="k"><i style="background:var(--grn)"></i>BLOCK 03 · HOME</div><h3>Korean scenery</h3><p>Ink-wash whirlwinds, hanji woodblock prints, the Chilseok magpie bridge and the Seoul rush hour.</p></div>
+      <div class="part"><div class="k"><i style="background:var(--pur)"></i>BLOCK 04 · SAFE</div><h3>Safe for everyone</h3><p>Every game is rated for all ages. No pay-to-gamble mechanics, only skill and thinking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="g" id="maker">
+  <div class="sh"><div><span class="stage">STAGE 3 <em>MAKER</em></span><h2>The maker</h2></div><p>Founded in Seoul, 2026</p></div>
+  <div class="maker">
+    <div class="big" aria-label="Simplefun Games"><span>SIMPLE</span><span>FUN</span><span>GAMES</span></div>
+    <div class="txt">
+      <p>Three minutes at a bus stop, thirty seconds in an elevator. SimpleFun Games is a small studio that turns those short gaps into a fun round.</p>
+      <p>Partnerships, listings and player questions all go to one inbox.</p>
+      <div class="mail"><span>simplefun.official@gmail.com</span><button type="button" id="cp" class="pxbtn step">COPY</button></div>
+    </div>
+  </div>
+</section>
+<div class="continue g"><b>CONTINUE?</b><a class="pxbtn step" href="#top">▲ BACK TO TOP</a></div>
+</main>
+
+<footer class="g">
+  <div>Simplefun Games · CEO Jiyeon Park · Business Reg. No. 517-45-01342 · Mail-order Business No. 2026-Seoul Gangnam-06954<br>402-81b, 4F, 12 Teheran-ro 70-gil, Gangnam-gu, Seoul, Republic of Korea · simplefun.official@gmail.com · © 2026 SIMPLEFUN GAMES</div>
+  <nav><a href="../en/privacy.html">Privacy Policy</a><a href="../en/terms.html">Terms of Service</a><a href="../index.html">한국어</a></nav>
+</footer>
+
+<script>
+(() => {
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const G = [
+  { v:'n-dolgae12', n:'SimpleFun Games', sub:'Whirlwind', code:'SF-01', tag:'9 IN 1', logo:'bundle', c:'#9cc3ff', d:'Nine quick games in one, from Whirlwind to Color Threads', gen:'Puzzle · Arcade' },
+  { v:'b-3dae', n:'Brain Big3', code:'SF-02', tag:'BRAIN', logo:'brain3', c:'#c7b4ff', d:'How much can your brain lift today? Reading, memory, reasoning', gen:'Brain · Puzzle' },
+  { v:'s-laser', n:'Laser Tycoon', code:'SF-03', tag:'TYCOON', logo:'laser', c:'#ffb3cf', d:'Raise the shutter and grow your own skin-care shop', gen:'Management · Sim' },
+  { v:'s-metro3', n:'Heaven Metro', code:'SF-04', tag:'ROUTE', logo:'metro', c:'#ffc7a8', d:'Draw lines to untangle the morning commute', gen:'Route puzzle · Strategy' },
+];
+// 카트리지
+document.getElementById('carts').innerHTML = G.map((g, i) => `
+  <div class="cart" data-i="${i}" style="--c:${g.c}"><span class="ridge"><i></i><i></i><i></i><i></i><i></i></span><span class="lab"><span class="art"><video src="../media/${g.v}.mp4" poster="../media/${g.v}.jpg" muted loop playsinline preload="none"></video></span>
+    <span class="txt" style="display:block"><span class="row"><span>${g.code}</span><span>${g.tag}</span></span><h3><img src="../img/${g.logo}-logo-s.jpg" alt="">${g.n}</h3><p>${g.d}</p><span class="row"><span>${g.gen}</span><span>ALL AGES</span></span></span>
+    <span class="acts"><button class="ins" type="button">▲ INSERT</button><a href="games/${g.logo}.html">DETAILS ▶</a></span></span><span class="pins"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>`).join('');
+// 테트로미노 띠
+const SH = { I:[[0,0],[1,0],[2,0],[3,0]], O:[[0,0],[1,0],[0,1],[1,1]], T:[[0,0],[1,0],[2,0],[1,1]], L:[[0,0],[0,1],[1,1],[2,1]], J:[[2,0],[0,1],[1,1],[2,1]], S:[[1,0],[2,0],[0,1],[1,1]], Z:[[0,0],[1,0],[1,1],[2,1]] };
+const COL = ['#e5402b','#f07c1a','#f3c21b','#2fb34d','#1fb8cf','#8b3fc4','#2457d6'], keys = Object.keys(SH); let bh = '';
+for (let r = 0; r < 2; r++) keys.concat(keys).forEach((k, i) => {
+  const cells = SH[k], w = Math.max(...cells.map(c => c[0])) + 1, h = Math.max(...cells.map(c => c[1])) + 1, u = 22;
+  bh += `<svg viewBox="0 0 ${w*u} ${2*u}">${cells.map(([x, y]) => `<rect x="${x*u+1}" y="${(y+2-h)*u+1}" width="${u-2}" height="${u-2}" fill="${COL[(i*3)%7]}" stroke="#1b1a17" stroke-width="2"/><rect x="${x*u+4}" y="${(y+2-h)*u+4}" width="6" height="3" fill="rgba(255,255,255,.55)"/>`).join('')}</svg>`;
+});
+document.getElementById('blocks').innerHTML = bh;
+
+// 게임기: 켜기(부팅) → 십자키·A/B·카트리지로 조작
+const con = document.getElementById('console'), hv = document.getElementById('hv'), hn = document.getElementById('hn'), osd = document.getElementById('osd'), osdt = document.getElementById('osdt');
+let gi = 0, auto, osdT;
+function show(i, why){
+  gi = (i + G.length) % G.length; const g = G[gi];
+  hv.src = `../media/${g.v}.mp4`; hv.poster = `../media/${g.v}.jpg`; hv.play().catch(() => {});
+  hn.textContent = g.sub || g.n;
+  osdt.innerHTML = `${gi+1}/${G.length} <b>${g.n}</b>`; osd.classList.add('show'); clearTimeout(osdT); osdT = setTimeout(() => osd.classList.remove('show'), 1600);
+  if (why === 'cart'){ con.classList.remove('bump'); void con.offsetWidth; con.classList.add('bump'); }
+}
+function restartAuto(){ clearInterval(auto); if (!reduce) auto = setInterval(() => show(gi + 1), 7000); }
+setTimeout(() => { con.classList.add('on'); restartAuto(); }, reduce ? 0 : 1900);
+con.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (!b) return; const k = b.dataset.k;
+  if (!con.classList.contains('on')) con.classList.add('on');
+  if (k === 'next' || k === 'start') show(gi + 1); else if (k === 'prev' || k === 'select') show(gi - 1);
+  else if (k === 'a') con.classList.add('color'); else if (k === 'b') con.classList.remove('color');
+  restartAuto(); });
+addEventListener('keydown', e => { if (e.target.closest('input,textarea')) return;
+  if (e.key === 'ArrowRight') { show(gi + 1); restartAuto(); } else if (e.key === 'ArrowLeft') { show(gi - 1); restartAuto(); }
+  else if (e.key.toLowerCase() === 'a') con.classList.add('color'); else if (e.key.toLowerCase() === 'b') con.classList.remove('color'); });
+document.querySelectorAll('.cart').forEach(c => { const v = c.querySelector('video');
+  c.addEventListener('pointerenter', () => v.play().catch(() => {})); c.addEventListener('pointerleave', () => v.pause());
+  c.querySelector('.ins').addEventListener('click', () => { c.classList.remove('in'); void c.offsetWidth; c.classList.add('in'); con.classList.add('on');
+    document.getElementById('top').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); setTimeout(() => show(+c.dataset.i, 'cart'), reduce ? 0 : 450); restartAuto(); }); });
+// 점수: 내려 읽을수록 오른다
+const sc = document.getElementById('sc');
+addEventListener('scroll', () => { const p = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight); sc.textContent = String(Math.round(p*10000/10)*10).padStart(6, '0'); }, { passive: true });
+
+// 로고: 원래 색을 그대로 둔 픽셀 그림
+const PAL = [[229,64,43],[240,124,26],[243,194,27],[47,179,77],[31,184,207],[139,63,196],[27,26,23],[200,198,190],[245,243,234]];
+function pixelLogo(img, n, cv){
+  const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, n, n);
+  const d = x.getImageData(0, 0, n, n).data, bg = [d[0], d[1], d[2]], o = cv.getContext('2d'), s = cv.width/n;
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++){
+    const k = (j*n + i)*4, p = [d[k], d[k+1], d[k+2]];
+    if (Math.hypot(p[0]-bg[0], p[1]-bg[1], p[2]-bg[2]) < 70) continue;
+    let best = PAL[0], bd = 1e9; for (const q of PAL){ const dd = (p[0]-q[0])**2 + (p[1]-q[1])**2 + (p[2]-q[2])**2; if (dd < bd){ bd = dd; best = q; } }
+    o.fillStyle = `rgb(${best})`; o.fillRect(Math.floor(i*s), Math.floor(j*s), Math.ceil(s), Math.ceil(s));
+  }
+}
+// 설계도 로고: 흑백 망점(베이어 디더) — 블록 조각마다 다른 회색 → 망점 밀도로 갈린다
+function ditherLogo(img, cv){
+  const n = 210, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, n, n);
+  const d = x.getImageData(0, 0, n, n).data, bg = [d[0], d[1], d[2]], B = [[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];
+  const o = cv.getContext('2d'), s = cv.width/n; o.fillStyle = '#1b1a17';
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++){
+    const k = (j*n + i)*4, r = d[k], g = d[k+1], b = d[k+2];
+    if (Math.hypot(r-bg[0], g-bg[1], b-bg[2]) < 70) continue;
+    const lum = (0.299*r + 0.587*g + 0.114*b)/255, mx = Math.max(r,g,b), mn = Math.min(r,g,b);
+    let dark;
+    if (lum < 0.25) dark = 1; else if (mx - mn < 40) dark = lum > 0.7 ? 0.25 : 0.5;
+    else { const cc = mx - mn; let h; if (mx === r) h = ((g-b)/cc + 6) % 6; else if (mx === g) h = (b-r)/cc + 2; else h = (r-g)/cc + 4; h *= 60;
+      dark = h < 18 || h >= 330 ? 0.82 : h < 40 ? 0.55 : h < 70 ? 0.2 : h < 160 ? 0.68 : h < 210 ? 0.36 : 0.92; }
+    if (dark*16 > B[j%4][i%4]) o.fillRect(i*s, j*s, s, s);
+  }
+}
+const img = new Image(); img.onload = () => { ditherLogo(img, document.getElementById('logo')); }; img.src = '../img/brand.png';
+document.getElementById('cp').addEventListener('click', e => { const b = e.currentTarget;
+  try { navigator.clipboard.writeText('simplefun.official@gmail.com').then(() => { b.textContent = 'COPIED'; setTimeout(() => b.textContent = 'COPY', 1500); }, () => {}); } catch (_) {} });
+})();
+</script>
