@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>심플펀게임즈 — 짧게 한 판, 가볍게 한 판</title>
@@ -16,11 +17,18 @@
 <meta property="og:title" content="심플펀게임즈 — 짧게 한 판, 가볍게 한 판">
 <meta property="og:description" content="규칙은 한 줄, 한 판은 몇 분. 토스 앱인토스에서 만나는 심플펀게임즈의 게임들.">
 <meta property="og:url" content="https://simplefungames.kr/">
-<meta property="og:image" content="https://simplefungames.kr/og.png">
+<meta property="og:image" content="https://simplefungames.kr/og2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="심플펀게임즈 — 짧게 한 판, 가볍게 한 판">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://simplefungames.kr/og2.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap">
 <link rel="stylesheet" href="retro.css">
 
+</head>
+<body>
 <header class="top g">
   <a class="word" href="#top"><img class="mk" src="img/brand.png" alt="" width="30" height="30"><b>SIMPLEFUN</b></a>
   <div class="score px" aria-hidden="true"><span>1UP <b id="sc">000000</b></span><span class="hs">HI-SCORE 010000</span><span class="lives"><i></i><i></i><i></i></span></div>
@@ -185,3 +193,5 @@ document.getElementById('cp').addEventListener('click', e => { const b = e.curre
   try { navigator.clipboard.writeText('simplefun.official@gmail.com').then(() => { b.textContent = '복사됨'; setTimeout(() => b.textContent = '복사', 1500); }, () => {}); } catch (_) {} });
 })();
 </script>
+</body>
+</html>
